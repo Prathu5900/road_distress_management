@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+venv310/
+
+# Datasets (too large for GitHub)
+merged_dataset2/
+merged_dataset/
+
+# Model weights (too large)
+*.pt
+
+# YOLO training runs
+yolo_runs/
+
+# Cache files
+__pycache__/
+*.cache
+*.pyc
+
+# Reports output (generated at runtime)
+reports/
+server_uploads/
+server_reports/
+
+# Zip files
+*.zip
+
+# VS Code
+.vscode/

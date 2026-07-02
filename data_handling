@@ -1,0 +1,19 @@
+yaml_content = """path: E:/CODE/road_distress_smartphone/merged_dataset2
+train: train/images
+val: val/images
+
+nc: 4
+names:
+  0: crack
+  1: Ravelling
+  2: Rutting
+  3: pothole
+"""
+
+with open(r"E:\CODE\road_distress_smartphone\merged_dataset2\data.yaml", 'w') as f:
+    f.write(yaml_content)
+
+print("Done")
+
+with open(r"E:\CODE\road_distress_smartphone\merged_dataset2\data.yaml", 'r') as f:
+    print(f.read())
